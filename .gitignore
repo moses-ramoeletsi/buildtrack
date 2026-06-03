@@ -1,0 +1,15 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/.env
+.DS_Store
+*.log
+
+# Keep uploads folder structure but ignore actual uploaded files
+server/uploads/documents/*
+server/uploads/profiles/*
+server/uploads/site-photos/*
+!server/uploads/documents/.gitkeep
+!server/uploads/profiles/.gitkeep
+!server/uploads/site-photos/.gitkeep
