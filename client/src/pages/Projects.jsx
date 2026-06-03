@@ -129,7 +129,7 @@ export default function Projects() {
                         <div className="flex items-center gap-1 text-slate-400"><Calendar size={12} />{formatDate(p.startDate)}</div>
                       </td>
                       <td className="table-cell">
-                        <div className="flex items-center gap-1 text-slate-300 font-mono text-xs"><DollarSign size={12} />{formatCurrency(p.budget)}</div>
+                        <div className="flex items-center gap-1 text-slate-300 font-mono text-xs">{formatCurrency(p.budget)}</div>
                       </td>
                       <td className="table-cell"><StatusBadge status={p.status} /></td>
                       <td className="table-cell">
